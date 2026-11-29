@@ -17,15 +17,12 @@
     }
     return computerChoice;
 }
-
 function getHumanChoice() {
-    let humanChoice = prompt("Choose your weapon warrior");
+    let humanChoice = prompt("Choose your weapon warrior [Rock, Scissor or Paper]");
     humanChoice = humanChoice.toLowerCase();
     return humanChoice;
 }
-
 let humanScore = 0
-
 let computerScore = 0
 
 function playRound() {
@@ -46,7 +43,6 @@ function playRound() {
         alert(human + " is defeated by " + computer +". " + humanScore + "-" + computerScore);
     }
 }
-
 function playGame() {
     humanScore = 0;
     computerScore = 0; 
@@ -57,9 +53,8 @@ function playGame() {
         return alert("You lose! " + humanScore + "-" + computerScore);
     } else {
         playRound();
-}}}
-//console.log(getHumanChoice())
-console.log(playGame())
+    }}}
+
     </script>
 </head>
 <body>
