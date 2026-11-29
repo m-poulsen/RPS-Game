@@ -11,7 +11,7 @@
     if (random <= 1/3) {
         computerChoice = "rock";
     } else if (random > 1/3 && random <= 2/3) {
-        computerChoice = "scissors";
+        computerChoice = "scissor";
     } else {
         computerChoice = "paper";
     }
@@ -20,6 +20,7 @@
 
 function getHumanChoice() {
     let humanChoice = prompt("Choose your weapon warrior");
+    humanChoice = humanChoice.toLowerCase();
     return humanChoice;
 }
 
@@ -27,6 +28,26 @@ let humanScore = 0
 
 let computerScore = 0
 
+function playRound() {
+    let human = getHumanChoice();
+    let computer = getComputerChoice();
+    if ((human == "rock" && computer == "scissor") ||
+        (human == "scissor" && computer == "paper") ||
+        (human == "paper" && computer == "rock")) {
+        humanScore = humanScore + 1;
+        alert(human + " beats " + computer +". " + humanScore + "-" + computerScore);
+    } else if (
+        (human == "rock" && computer == "rock") ||
+        (human == "scissor" && computer == "scissor") ||
+        (human == "paper" && computer == "paper") ){ 
+        alert("It is a tie. " + humanScore + " - " + computerScore)
+    } else {
+        computerScore = computerScore + 1;
+        alert(human + " is defeated by " + computer +". " + humanScore + "-" + computerScore);
+    }
+}
+//console.log(getHumanChoice())
+console.log(playRound())
     </script>
 </head>
 <body>
