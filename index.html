@@ -46,8 +46,20 @@ function playRound() {
         alert(human + " is defeated by " + computer +". " + humanScore + "-" + computerScore);
     }
 }
+
+function playGame() {
+    humanScore = 0;
+    computerScore = 0; 
+    for (let i = 0; (humanScore <= 5 && computerScore <= 5); i++) {
+    if (humanScore == 5) {
+        return alert("You win! " + humanScore + "-" + computerScore);
+    } else if (computerScore == 5) {
+        return alert("You lose! " + humanScore + "-" + computerScore);
+    } else {
+        playRound();
+}}}
 //console.log(getHumanChoice())
-console.log(playRound())
+console.log(playGame())
     </script>
 </head>
 <body>
