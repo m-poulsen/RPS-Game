@@ -1,0 +1,38 @@
+/*
+Create function getComputerChoice
+declare the variable for random selection between RSP, consisting of Math.random(). 
+If value =< 1/3, then it is rock
+If 1/3 < value => 2/3, then it is scissors 
+If value > 2/3, then it is paper
+Return the choice
+
+Create function getHumanChoice
+    prompt function that asks "Choose 'Rock', 'scissors' or 'paper'"
+
+Create variable humanScore
+ let humanScore = 0 
+
+Create variable computerScore
+ let computerScore = 0 
+
+create a function playRound
+    Using the humanChoice and computerChoice to decide who wins. 
+    if humanChoice = Rock and computerChoice = scissors 
+    else if
+    humanChoice = scissors and computerChoice = paper
+    or
+    humanChoice = paper and computerChoice = rock
+    increase humanScore +1 and alert "You win! ${humanChoice} beats ${computerChoice}"
+    else 
+    increase computerScore +1 and alert "You lost! ${humanChoice} looses to ${computerChoice}"
+
+
+Create function playGame
+    set humanScore and computerScore to 0
+    activate playRound
+    display the score of the round 
+    if the score of either the human or the computer is below 5 start a new round 
+    when the human or the computer reaches 5 points, declare a victory or a defeat. 
+
+
+*/
