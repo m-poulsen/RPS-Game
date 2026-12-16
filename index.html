@@ -31,11 +31,7 @@
     }
     return computerChoice;
     }
-    function getHumanChoice() {
-        let humanChoice = prompt("Choose your weapon warrior [Rock, Scissor or Paper]");
-        humanChoice = humanChoice.toLowerCase();
-        return humanChoice;
-    }
+
     let humanScore = 0;
     let computerScore = 0;
     let round = 0;
@@ -81,13 +77,39 @@
     
     buttons.addEventListener("click", (event) => {
         let target = event.target;
-
+        let humanChoice = ""
         switch(target.id) {
             case "rock":
+                humanChoice = "rock";
+                break;
+            
+            case "scissor":
+                humanChoice = "scissor";
+                break;
+
+            case "paper":
+                humanChoice = "paper";
+                break;
         }
-        console.log(target)
-        console.log(target.id)
-        console.log(target.item)
+
+        playRound(humanChoice);
+        gameScoreText.textContent = `You VS. Computer. Game Score: ${humanScore} - ${computerScore}`;
+        roundText.textContent = `Round: ${round}`
+
+        function reset() {
+            humanScore = 0;
+            computerScore = 0;
+            round = 0;
+        }
+
+        if (humanScore === 5) {
+            alert(`Victory! You scored 5 points!`)
+            reset();
+        } else if (computerScore === 5) {
+            alert(`Defeated! The computer has 5 points!`)
+            reset();
+        }
+        console.log(humanScore)
     })
     /*
     rock.addEventListener("click", () => {
